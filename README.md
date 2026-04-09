@@ -1,2 +1,0 @@
-# Assignment03
-Trees
